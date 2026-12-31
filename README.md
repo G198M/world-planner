@@ -9,6 +9,8 @@ Plan factory production, deliveries, resource use and power generation on a phon
 2. Select a factory or create one. Open **Factories** to see recipes, inputs, machine settings and construction checklists.
 3. Use **Overview** to check power, world limits and anything needing attention. Select the question mark beside **Practical** and **Strict** for the clock rounding rules.
 
+The guide opens on each visit. Tick **Don’t show again** to hide it in this browser. Select your world name and choose **Quick guide** to reopen it or clear the checkbox.
+
 ## Keeping your plans
 
 Your browser saves worlds locally. Use **Download plan** to keep a backup before clearing browser data or changing devices. On another device, open the arrow beside the download button and choose **Import plan**. Plans and construction progress travel in the JSON file.
